@@ -9,6 +9,13 @@ names, and a transparent hand-curated seed dataset.**
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![AtillAI](https://img.shields.io/badge/by-AtillAI-orange)](https://atillai.ir)
 
+![Held-out accuracy per seed for gender and origin, and seed-dataset composition by gender and origin](docs/assets/results.svg)
+
+![Architecture: normalisation, dictionary lookup, and character n-gram Naive Bayes fallback for unseen names](docs/assets/architecture.svg)
+
+*Figures are generated from live measurements, not illustrations — regenerate with
+`PYTHONPATH=src python3 scripts/plot_results.py` (10 stratified 75/25 splits, seeds 0–9).*
+
 CRM, banking, insurance and registry systems in Iran constantly need to infer
 gender from a first name (for salutations, data cleaning, deduplication).
 This library does it with an auditable hybrid design: exact lookup over a
